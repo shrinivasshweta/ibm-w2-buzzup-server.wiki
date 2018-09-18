@@ -1,4 +1,5 @@
-```{"Phone Number": String,`
+```
+{"Phone Number": String,`
  `"email id " : string,`
  `"password" : string,`
  `"personal info":{ "name" :string,`
@@ -13,4 +14,5 @@
                            `"duration":[...],`
                            `"language":[..]`
                           `}`
-`}`
+`}
+```
