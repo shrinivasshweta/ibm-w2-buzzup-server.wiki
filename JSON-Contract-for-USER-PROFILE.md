@@ -4,7 +4,8 @@
  "password" : String,
  "personal info":{ "name" :String,
 		   "gender" : String,
-		   "dob": Date
+		   "dob": Date,
+                   "city":string
 		   }
  "preferences":{ "movies":{
                            "languages":[...],
