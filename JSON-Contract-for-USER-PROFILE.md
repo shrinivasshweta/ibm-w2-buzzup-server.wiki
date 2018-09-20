@@ -1,19 +1,14 @@
-```
-{"Phone Number":String,
- "email id " : String,
- "password" : String,
- "personal info":{ "name" :String,
-		   "gender" : String,
-		   "dob": Date,
-                   "city":string
-		   }
- "preferences":{ "movies":{
-                           "languages":[...],
-  	                   "genres":[...],
-	                 }
-                 "events":{"category":[...],
-                           "duration":[...],
-                           "languages":[..]
-                          }
+{"userId":"02",
+"userEmail": "shshre31@in.ibm.com",
+"userPassword":"root123",
+"userMobile":"9690",
+"userName":"shweta",
+"userGender":"female",
+"age":"18",
+"city":"hyd",
+"fburl":"facebook.com",
+"twitterurl":"twitter.com",
+"prefLang":["english"],
+"movieGenre":["comedy"],
+"eventCategory":["standup"]
 }
-```
