@@ -1,5 +1,6 @@
+```
 {"userId":"02",
-"userEmail": "shshre31@in.ibm.com",
+"userEmail": "shshri31@in.ibm.com",
 "userPassword":"root123",
 "userMobile":"9690",
 "userName":"shweta",
@@ -12,3 +13,4 @@
 "movieGenre":["comedy"],
 "eventCategory":["standup"]
 }
+```
