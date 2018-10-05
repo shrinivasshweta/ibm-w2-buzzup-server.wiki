@@ -1,3 +1,4 @@
+```
 int id,
 String emailId, 
 String eventName,	
@@ -14,3 +15,4 @@ int numberOfGuests,
 boolean isCompleted,
 String artist,
 String[] recipientEmail, 
+```
