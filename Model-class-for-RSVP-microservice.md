@@ -1,5 +1,5 @@
 ```
-int id,
+String id,
 String emailId, 
 double creatorPhoneNo,
 String eventName,	
